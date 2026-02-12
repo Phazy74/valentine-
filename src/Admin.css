@@ -1,0 +1,26 @@
+/* src/Admin.css */
+.admin-container {
+  min-height: 100vh;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.admin-list {
+  width: 100%;
+  max-width: 500px;
+}
+
+.admin-card {
+  background: #111;
+  border-left: 6px solid #eab308;
+  padding: 20px;
+  margin: 15px 0;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.admin-name { font-size: 22px; font-weight: 900; text-transform: uppercase; color: #fff; }
+.admin-date { color: #666; font-size: 12px; }
